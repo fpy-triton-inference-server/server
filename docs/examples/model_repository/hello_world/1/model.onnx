@@ -1,0 +1,22 @@
+pytorch2.1.2:L
+
+x3
+Identity_0"Identity
+main_graphZ
+x
+
+
+b
+3
+
+
+BB
+com.microsoft.nchwcB
+
+ai.onnx.mlB
+com.ms.internal.nhwcB
+ai.onnx.trainingB
+ai.onnx.preview.trainingB
+com.microsoftB
+com.microsoft.experimentalB
+org.pytorch.aten

@@ -1,0 +1,19 @@
+name: "hello_world"
+platform: "onnxruntime_onnx"
+max_batch_size : 0
+input [
+  {
+    name: "x"
+    data_type: TYPE_FP32
+    format: FORMAT_NONE
+    dims: [ 11 ]
+  }
+]
+
+output [
+  {
+    name: "3"
+    data_type: TYPE_FP32
+    dims: [ 11 ]
+  }
+]

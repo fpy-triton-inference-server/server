@@ -1,0 +1,19 @@
+name: "two_models"
+platform: "onnxruntime_onnx"
+max_batch_size : 0
+input [
+  {
+    name: "x"
+    data_type: TYPE_FP32
+    format: FORMAT_NONE
+    dims: [ 50 ]
+  }
+]
+
+output [
+  {
+    name: "5"
+    data_type: TYPE_FP32
+    dims: [ 10 ]
+  }
+]
